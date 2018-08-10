@@ -17,4 +17,4 @@ Execute the following file:
 ```
 python searchNetwork.py
 ```
-The location of the image directory is in the ``fullCameraCheckVer2.py`` file. Check the variables ``baseImage``, ``filePath``, ``searchString`` and ``searchString2`` before deploying it. 
+The location of the image directory is mentioned in the ``fullCameraCheckVer2.py`` file. In this file, check the variables ``baseImage``, ``filePath``, ``searchString`` and ``searchString2`` before deploying it.  ``searchNetwork.py`` file is internally using this file.
